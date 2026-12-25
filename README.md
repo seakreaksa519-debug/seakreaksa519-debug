@@ -1,14 +1,18 @@
-## Hello there 👋
+# My Digital Literacy & AI Portfolio
 
-**seakreaksa519-debug/seakreaksa519-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
+I am a student learning digital literacy and how to use GitHub.
 
-Here are some ideas to get you started:
+## What I learned
+- How to download and install GitHub Desktop.
+- How to create a GitHub account.
+- How to create a repository.
+- How to edit files in a repository.
+- How to verify my changes on GitHub.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## Tools I used
+- GitHub: Created and managed my repositories.
+- GitHub Desktop: Learned how to work with repositories.
+
+## Contact
+[[My LinkedIn profile](https://github.com/seakreaksa519-debug/seakreaksa519-debug)]
